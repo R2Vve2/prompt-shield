@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "Layered prompt-injection and jailbreak detection: explainable rules, a TF-IDF classifier, an optional Claude judge, document scanning and canary tokens"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["scikit-learn>=1.3", "numpy>=1.24", "joblib", "fastapi>=0.110", "uvicorn>=0.29", "httpx>=0.27"]
 
 [project.optional-dependencies]
@@ -12,7 +13,7 @@ judge = ["anthropic>=0.70"]
 dev = ["pytest>=8", "ruff>=0.5"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
