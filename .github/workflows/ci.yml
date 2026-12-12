@@ -21,6 +21,7 @@ jobs:
         run: |
           python scripts/download_data.py
           python -m promptshield.train
+          python scripts/eval_set.py data/realistic_test.jsonl --show
       - uses: actions/upload-artifact@v4
         with:
           name: metrics
