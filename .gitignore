@@ -6,3 +6,5 @@ __pycache__/
 *.egg-info/
 models/
 data/deepset_*.jsonl
+build/
+dist/
